@@ -1,0 +1,9 @@
+{
+  "name": "The Lost Things Archive",
+  "short_name": "Lost Things",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0c1514",
+  "theme_color": "#101a19",
+  "description": "An offline-first real-world mystery quest archive"
+}
